@@ -10,6 +10,9 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read  # доступ к содержимому репозитория
+      metadata: read   # доступ к метаданным
     steps:
       - name: Checkout repository
         uses: actions/checkout@v3
